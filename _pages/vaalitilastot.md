@@ -13,7 +13,7 @@ Syyt rannalle jäämiseen jaetaan tässä kahteen luokkaan Katzin (1986) säänt
 </p>
 
 <p>
-Alla on taulukoitu syyt eduskunnan koostumuksen uusiutumiseen vuoden 1975 vaaleista alkaen, jonka jälkeen eduskuntavaalit on säännönmukaisesti järjestetty neljän vuoden välein. Data vaaleista 1975–2015 on Gianluca Passarellin (2020, s. 171) teoksesta <i>Preferential Voting Systems</i>, vaalit 2019 ja 2023 ovat itse taulukoitua tuoretta dataa.
+Alla on taulukoitu syyt eduskunnan koostumuksen uusiutumiseen vuoden 1975 vaaleista alkaen, jonka jälkeen eduskuntavaalit on säännönmukaisesti järjestetty neljän vuoden välein. Data vaaleista 1975–2011 on Gianluca Passarellin (2020, s. 171) teoksesta <i>Preferential Voting Systems</i>, vaalit 2015, 2019 ja 2023 ovat itse taulukoitua dataa <a href="https://tulospalvelu.vaalit.fi/fi/index.html" target="_blank">tulospalvelu.vaalit.fi</a> perusteella.
 </p>
 
 <div style="overflow-x:auto;">
@@ -37,34 +37,34 @@ Alla on taulukoitu syyt eduskunnan koostumuksen uusiutumiseen vuoden 1975 vaalei
     <tr>
         <td>Keskiarvo</td>
         <td>200</td>
-        <td>20.0%</td>
-        <td>59.9%</td>
-        <td>2.6%</td>
-        <td>17.5%</td>
+        <td>20.1%</td>
+        <td>60.0%</td>
+        <td>3.2%</td>
+        <td>16.7%</td>
     </tr>
     <tr>
         <td>2023</td>
         <td>200</td>
         <td>18.0%</td>
-        <td>67.0%</td>
-        <td>3.5%</td>
-        <td>11.5%</td>
+        <td>67.5%</td>
+        <td>5.0%</td>
+        <td>9.5%</td>
     </tr>
     <tr>
         <td>2019</td>
         <td>200</td>
         <td>22.5%</td>
         <td>55.5%</td>
-        <td>2.0%</td>
-        <td>20.0%</td>
+        <td>7.0%</td>
+        <td>15.0%</td>
     </tr>
     <tr>
         <td>2015</td>
         <td>200</td>
-        <td>19.5%</td>
-        <td>61.0%</td>
-        <td>2.5%</td>
-        <td>17.0%</td>
+        <td>20.5%</td>
+        <td>61.5%</td>
+        <td>4.5%</td>
+        <td>13.5%</td>
     </tr>
     <tr>
         <td>2011</td>
@@ -170,34 +170,34 @@ Alla on taulukoitu syyt eduskunnan koostumuksen uusiutumiseen vuoden 1975 vaalei
     <tr>
         <td>Keskiarvo</td>
         <td>200</td>
-        <td>40.1</td>
-        <td>119.8</td>
-        <td>5.2</td>
-        <td>35.0</td>
+        <td>40.2</td>
+        <td>119.9</td>
+        <td>6.5</td>
+        <td>33.4</td>
     </tr>
     <tr>
         <td>2023</td>
         <td>200</td>
         <td>36</td>
-        <td>134</td>
-        <td>7</td>
-        <td>23</td>
+        <td>135</td>
+        <td>10</td>
+        <td>19</td>
     </tr>
     <tr>
         <td>2019</td>
         <td>200</td>
         <td>45</td>
         <td>111</td>
-        <td>4</td>
-        <td>40</td>
+        <td>14</td>
+        <td>30</td>
     </tr>
     <tr>
         <td>2015</td>
         <td>200</td>
-        <td>39</td>
-        <td>122</td>
-        <td>5</td>
-        <td>34</td>
+        <td>41</td>
+        <td>123</td>
+        <td>9</td>
+        <td>27</td>
     </tr>
     <tr>
         <td>2011</td>
